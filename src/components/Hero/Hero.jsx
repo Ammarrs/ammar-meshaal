@@ -4,7 +4,7 @@ import { GoArrowDown } from "react-icons/go";
 
 import Illustration from "./Illustration";
 import JobStatus from "../Status/JobStatus";
-
+import { Link } from "react-router-dom";
 
 const Hero = () => {
   return (
@@ -14,7 +14,7 @@ const Hero = () => {
           <span className="text-secondary text-xs">
             INDEPENDENT DEVELOPER / CREATIVE MIND
           </span>
-          <JobStatus/>
+          <JobStatus />
           <div className="name flex flex-col font-bold text-9xl font-heading">
             <span className="px-0.5">AMMAR</span>
             <span>MESHAAL</span>
@@ -29,16 +29,20 @@ const Hero = () => {
             </span>
           </div>
           <div className="flex gap-3">
-            <Button accent>
-              Explore My Work <GoArrowUpRight />
-            </Button>
-            <Button>
-              let's build somthing
-              <GoArrowUpRight />
-            </Button>
+            <Link to="/work">
+              <Button accent>
+                Explore My Work <GoArrowUpRight />
+              </Button>
+            </Link>
+            <Link to="/contact">
+              <Button>
+                let's build somthing
+                <GoArrowUpRight />
+              </Button>
+            </Link>
           </div>
         </div>
-        <Illustration/>
+        <Illustration />
       </div>
       <div className="flex justify-between items-center font-mono text-xs text-secondary">
         <span>DESIGN-LED. ENGINEERED TO WORK.</span>
@@ -46,8 +50,12 @@ const Hero = () => {
       </div>
       <div className="flex justify-between items-center text-xs border-t border-t-border py-7">
         <span>FRONTEND DEVELOPMENT</span>
-        <span className="text-secondary">REACT / TYPESCRIPT / TAILWIND CSS</span>
-        <span className="flex items-center gap-2 text-secondary">SCROLL TO EXPLORE <GoArrowDown/></span>
+        <span className="text-secondary">
+          REACT / TYPESCRIPT / TAILWIND CSS
+        </span>
+        <span className="flex items-center gap-2 text-secondary">
+          SCROLL TO EXPLORE <GoArrowDown />
+        </span>
       </div>
     </div>
   );
