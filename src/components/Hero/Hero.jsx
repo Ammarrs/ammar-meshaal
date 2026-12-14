@@ -3,6 +3,7 @@ import { GoArrowUpRight } from "react-icons/go";
 import { GoArrowDown } from "react-icons/go";
 
 import Illustration from "./Illustration";
+import JobStatus from "../Status/JobStatus";
 
 
 const Hero = () => {
@@ -13,12 +14,7 @@ const Hero = () => {
           <span className="text-secondary text-xs">
             INDEPENDENT DEVELOPER / CREATIVE MIND
           </span>
-          <div className="status flex gap-2 items-center">
-            <div className="bg-accent w-1.5 h-1.5 rounded-4xl"></div>
-            <span className="text-accent text-sm font-mono">
-              Available for freelance
-            </span>
-          </div>
+          <JobStatus/>
           <div className="name flex flex-col font-bold text-9xl font-heading">
             <span className="px-0.5">AMMAR</span>
             <span>MESHAAL</span>

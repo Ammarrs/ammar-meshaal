@@ -1,5 +1,5 @@
 import React from 'react'
-import myAvatar from "../../../public/avatar/my-av-front.png"
+import myAvatar from "/avatar/my-av-front.png"
 
 const Avatar = () => {
   return (

@@ -16,7 +16,7 @@ export const Footer = () => {
           <div className="social flex gap-4">
             {socialLinks.map((socialLink) => (
               <a
-                id={socialLink.id}
+                key={socialLink.id}
                 href={socialLink.path}
                 className="flex items-center gap-2"
               >

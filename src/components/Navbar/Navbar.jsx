@@ -15,7 +15,7 @@ const Navbar = () => {
   return (
     <div className="px-15">
       <div className="py-5 flex justify-between items-center border-b border-b-border">
-        <Brand/>
+        <Brand />
         <div className="nav-links flex gap-10 text-lg">
           {navLinks.map((navLink) => (
             <NavLink
@@ -30,7 +30,7 @@ const Navbar = () => {
           ))}
         </div>
         <div className="button">
-          <Button>
+          <Button cv>
             <span>CV</span> <RiDownloadLine />
           </Button>
         </div>

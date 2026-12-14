@@ -1,10 +1,10 @@
-import react3dicon from "../../../public/icons/3D/floating/reacticon.png"
-import express3dicon from "../../../public/icons/3D/floating/expressicon.png"
-import git3dicon from "../../../public/icons/3D/floating/giticon.png"
-import js3dicon from "../../../public/icons/3D/floating/javascripticon.png"
-import node3dicon from "../../../public/icons/3D/floating/nodejsicon.png"
-import tailwind3dicon from "../../../public/icons/3D/floating/tailwindicon.png"
-import ts3dicon from "../../../public/icons/3D/floating/typescripticon.png"
+import react3dicon from "/icons/3D/floating/reacticon.png"
+import express3dicon from "/icons/3D/floating/expressicon.png"
+import git3dicon from "/icons/3D/floating/giticon.png"
+import js3dicon from "/icons/3D/floating/javascripticon.png"
+import node3dicon from "/icons/3D/floating/nodejsicon.png"
+import tailwind3dicon from "/icons/3D/floating/tailwindicon.png"
+import ts3dicon from "/icons/3D/floating/typescripticon.png"
 import Avatar from "../Avatar/Avatar";
 
 const Illustration = () => {

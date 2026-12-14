@@ -9,21 +9,21 @@ const Featured = () => {
   const projectObjects = [
     {
       id: 1,
-      img: "/public/project-images/KEMETRA.png",
+      img: "/project-images/KEMETRA.png",
       projectName: "KEMETRA",
       projectDesc: "Travel & culture / Concept preview",
       projectTech: ["React", "Tailwind", "Express"],
     },
     {
       id: 2,
-      img: "/public/project-images/bLock.png",
+      img: "/project-images/bLock.png",
       projectName: "bLock",
       projectDesc: "Manage, Track & Save your time",
       projectTech: ["JavaScript", "Tailwind", "React"],
     },
     {
       id: 3,
-      img: "/public/project-images/pulse.png",
+      img: "/project-images/pulse.png",
       projectName: "Lustro",
       projectDesc: "A colorful presentation viewer",
       projectTech: ["React", "Tailwind", "Express"],
@@ -41,7 +41,7 @@ const Featured = () => {
       </div>
       <div className="grid grid-cols-3 gap-5">
         {projectObjects.map((projectObject) => {
-          return <ProjectCard projectObject={projectObject} />;
+          return <ProjectCard key={projectObject.id} projectObject={projectObject} />;
         })}
       </div>
       <div className="py-5 border-b border-b-border">

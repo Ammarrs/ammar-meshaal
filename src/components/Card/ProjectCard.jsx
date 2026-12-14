@@ -7,7 +7,7 @@ const ProjectCard = ({projectObject}) => {
       <span className="text-secondary">{projectObject.projectDesc}</span>
       <div className="flex gap-5 text-secondary">
         {projectObject.projectTech.map((item) => {
-          return <span className="">{item}</span>
+          return <span key={item} className="">{item}</span>
         })}
       </div>
       <div className="text-accent font-mono text-sm">{projectObject.id.toString().padStart(2, "0")}</div>
